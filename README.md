@@ -11,3 +11,18 @@ Planned Features:
 - Voice Presets (Soft / Hard / Cute)
 - Video to Audio
 - MP3 Export
+
+## Status
+
+✅ FFmpeg Engine Working
+
+Current Progress:
+- Audio import ✔
+- Audio enhancement ✔
+- Noise reduction ✔
+
+Next:
+- Flutter UI
+- Pick Audio Button
+- Enhance Button
+- Save Button
